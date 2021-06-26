@@ -2,8 +2,7 @@ Welcome to the MasterWookie wiki!
 
 ![](https://media.discordapp.net/attachments/834292311856250911/834877593664749598/6919521.jpg)
 
-**Welcome to the Wookie Force Bot Wiki**
-***
+**Welcome to the Master Wookie Bot Wiki**
 
 
 A discord bot called MasterWookie is being created to assist:
